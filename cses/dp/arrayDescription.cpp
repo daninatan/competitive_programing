@@ -54,7 +54,7 @@ int main(){
 				newQuant+= 1;
 			}
 		}else if(i == 0){
-			continue;
+			if(numbers[i + 1] != 0)
 		}
 
 		if(quant == 0){
